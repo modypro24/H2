@@ -17,7 +17,7 @@
     "@react-navigation/native": "latest",
     "@react-navigation/native-stack": "latest",
     "convex": "1.31.7",
-    "convex/react": "latest",
+    "convex/review": "latest",
     "convex/server": "1.31.7",
     "convex/values": "1.31.7",
     "expo": "^52.0.46",
